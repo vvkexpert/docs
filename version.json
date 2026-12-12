@@ -4,7 +4,7 @@
     "terms":   { "version": 1, "file": "terms-v1.html",   "hash": "fcae48c64662ca0251cc4c8c554f08c0091ea643756ed792b372a11cebd11b8d", "major": false }
   },
   "catalog": {
-    "version": 2,
+    "version": 1,
     "file": "exam_list.json",
     "hash": "4e8365298df623daf00186249fc1c6d2f05dcdbd7c8ac7512ed486742e144c0b"
   },
